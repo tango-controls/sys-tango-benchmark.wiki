@@ -14,8 +14,8 @@ Test device should allow to make calls on selected attributes, commands and pipe
 
 ## Benchmark results related interface:
 ### Attributes:
-* AlwaysExecutedHookCount, DevLong
-* ReadAttributeHardwareCount, DevLong
+* AlwaysExecutedHookCount, DevLong, number of always_executed_hook calls since ResetCounters
+* ReadAttributeHardwareCount, DevLong, 
 * WriteAttributeCounterCount, DevLong
 * ScalarReadsCount, DevLong
 * SpectrumReadsCount, DevLong
@@ -25,5 +25,5 @@ Test device should allow to make calls on selected attributes, commands and pipe
 * CommandCallsCount, DevLong
 * TimeSinceReset, DevDouble, [seconds]
 ### Commands:
-* ResetCouners
+* _void_ ResetCounters(_void_), resets all counters and timer
 
