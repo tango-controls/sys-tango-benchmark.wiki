@@ -1,13 +1,29 @@
 Test device should allow to make calls on selected attributes, commands and pipes. These calls should be counted to allow for making benchmark. Counting results should be provided as dedicated attributes.
 
-Benchmark calls interface:
-* attr BenchmarkScalarAttribute, default type DevDouble
-* attr BenchmarkSpectrumAttribute, default type DevDouble
-* attr BenchmarkImageAttribute, default type DevDouble
-* pipe BenchmarkPipe, 
-* command void BenchmarkCommand(void)
-* command void SetSpectrumSize(DevLong)
-* command void SetImageSize(DeVarLong)
+## Benchmark calls related interface:
+### Attributes:
+* BenchmarkScalarAttribute, _DevDouble_
+* BenchmarkSpectrumAttribute, _DevDouble_
+* BenchmarkImageAttribute, _DevDouble_
+### Pipes:
+* pipe BenchmarkPipe,
+### Command: 
+* _void_ BenchmarkCommand(_void_)
+* _void_ SetSpectrumSize(_DevLong_)
+* _void_ SetImageSize(_DevVarLong_)
 
-Benchmark results:
+## Benchmark results related interface:
+### Attributes:
+* AlwaysExecutedHookCount, DevLong
+* ReadAttributeHardwareCount, DevLong
+* WriteAttributeCounterCount, DevLong
+* ScalarReadsCount, DevLong
+* SpectrumReadsCount, DevLong
+* ImageReadsCount, DevLong
+* ScalarWritesCount, DevLong
+* SpectrumWritesCount, DevLong
+* CommandCallsCount, DevLong
+* TimeSinceReset, DevDouble, [seconds]
+### Commands:
+* ResetCouners
 
