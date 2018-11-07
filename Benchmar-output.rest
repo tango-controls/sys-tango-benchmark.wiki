@@ -1,0 +1,47 @@
+Each benchmark script should provide output to stdout and to a CSV file. 
+
+stdout
+------
+
+The stdout should be formatted .rst compatible as the following:
+
+.. code-block::
+
+   [title]
+   =======
+
+   [short benchmark description]
+
+   **Date:** [date and hour of start]
+
+   Benchmark setup
+   ---------------
+
+   [ setup info]
+
+   Results
+   -------
+
+   =========  ================= =================      =================   ================     =================  ============ 
+    Run no.    [result name 1]   [result name 2]  ...   [result name n]     [input name 1]  ...   [input name 2]    Time [sec]
+   =========  ================= =================      =================   ================     =================  ============
+       [                    values from subsequent runs                                                               ]   
+   =========  ================= =================      =================   ================     =================  ============
+
+Where:
+
+* `[result name #]` are names of counters or measured result with unit if other than count. For example `Read speed [read/sec]`
+* `[input name #]` are names of setup parameters for benchamrk, like `No. clients`.  
+* `Time` column provides period in seconds over which a certain run was performed  
+
+CSV file
+--------
+
+CSV file should contain on the first four rows the following:
+
+* Title (benchmark name)
+* Date and time of benchamrk start
+* setup info, as list of command line arguments
+* Header as in the stdout result table 
+
+Then rows with results.
