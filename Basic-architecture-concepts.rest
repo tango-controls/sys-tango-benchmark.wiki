@@ -1,0 +1,18 @@
+The system will be composed by the following (groups of) components:
+
+#. **Target device servers** providing C++, Java and Python device classes. These device classes provide mocking interface along with counting facility (to measure operations).
+
+#. Set of **benchmark scripts**. These scripts run specific benchmark tests and produce output to stdout as reStructuredText and to a CSV file. These will be implemented in Python. Each script iterates over a specific parameter and runa measurement test.  Most of the tests requires creating of client workers. At the beginning the workers are python ones. However it will be possible to extend the scripts to use C++ or Java workers. 
+
+#. **Benchmark runner script**. It is a tool for setting up an environment and running a set of benchmarks defined in a config file. The config file will support YML and JSON formats. The configuration will provide items related to list of expected benchamrks to be run
+
+#. Benchmark **report generator** which gather outputs from benchmarks and produce a PDF with data and plots. It will be integrated into the benchmark runner.
+
+#. **Docker images** for rapid and simple benchmark deployment and running. 
+
+   - A server docker image will provide default setup of running target devices along with tango database 
+     (TANGO_HOST functionality) and Starter. It should be possible to deploy this image with an external TANGO_HOST.
+     In that case, container will not start it s database. This should be possible by specifying this on 
+     docker command line while starting a new container.
+   - A client docker image will provide benchmark tools and default configuration file. It will allow
+     to invoke a command `benchmarkrunner` directly after deploying related container. 
