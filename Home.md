@@ -4,4 +4,4 @@ The articles on this Wiki provides general and common information mostly related
 
 These should be treated as draft/work in progress documents. Some of them may be a quick notes and their editorial form not perfect ;-).
 
-Proper documentation will be provided separately 👍 .
+Proper user documentation will be provided separately 👍 .
