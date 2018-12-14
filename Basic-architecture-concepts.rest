@@ -1,4 +1,6 @@
-The system will be composed by the following (groups of) components:
+The information here is to explain the project plan and to provide base for components specification.
+
+The system is/will be composed by the following (groups of) components:
 
 #. **Target device servers** providing C++, Java and Python device classes. These device classes provide mocking interface along with counting facility (to measure operations).
 
